@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+
+@theme {
+  /* Theme Colors */
+  --color-primary-300: #1d2233;
+  --color-primary-500: #0f1322;
+  --color-primary-700: #050919;
+  
+  --color-secondary-200: #f6f4f2;
+  --color-secondary-300: #eeece8;
+  --color-secondary-400: #b4b2ac;
+  --color-secondary-500: #cecbc3;
+  --color-secondary-600: #f1765b;
+  --color-secondary-700: #f25ba3;
+
+  /* Animation Here */
+  --animate-dash-loader: dashLoader 3s ease-in-out forwards;
+  --animate-fade-in: fadeIn 0.5s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from { transform: translateY(50%); opacity: 0; }
+  to { transform: translateY(0); opacity: 100; }
+}
+
+@keyframes dashLoader {
+  0% { width: 0; }  
+  15% { width: 25%;}
+  35% { width: 35%;}
+  45% { width: 50%;}
+  60% { width: 65%; }  
+  75% { width: 70%; }  
+  85% { width: 85%; }
+  95% { width: 90%; } 
+  100% { width: 100%; }
+}
